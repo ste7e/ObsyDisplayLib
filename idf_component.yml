@@ -1,4 +1,9 @@
+version: "1.0.0"
+description: "Display layout, panel, page, and screen library for ESP-IDF"
+url: "https://github.com/ste7e/ObsyDisplayLib.git"
 dependencies:
+  idf:
+    version: ">=5.0.0"
   lvgl/lvgl: "8.3.0"
   esp_lcd_sh1107: "^1"
   esp_lvgl_port: "^1"
